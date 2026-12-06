@@ -32,6 +32,13 @@ export function Navbar() {
             PDF Guru
           </a>
 
+          <a
+            href="https://interview.meraipu.in"
+            className="text-sm font-medium text-foreground/80 hover:text-primary transition"
+          >
+            Interview
+          </a>
+
           <Link
             href="/about"
             className="text-sm font-medium text-foreground/80 hover:text-primary transition"
@@ -73,6 +80,13 @@ export function Navbar() {
             className="text-sm font-medium text-foreground/80 hover:text-primary transition"
           >
             PDF Guru
+          </a>
+
+          <a
+            href="https://interview.meraipu.in"
+            className="text-sm font-medium text-foreground/80 hover:text-primary transition"
+          >
+            Interview
           </a>
 
           <Link
