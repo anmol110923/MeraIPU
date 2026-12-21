@@ -2,7 +2,8 @@ import fs from "fs";
 import path from "path";
 import matter from "gray-matter";
 import type { ExternalLinks, FileLink, Subject, SubjectFrontmatter } from "./types";
-import { BRANCH_SLUGS } from "@/constants/branches";
+import { unitTopic, type SearchEntry } from "./search";
+import { BRANCHES, BRANCH_SLUGS } from "@/constants/branches";
 import externalLinks from "@/content/external-links.json";
 
 const CONTENT_DIR = path.join(process.cwd(), "content");
@@ -120,4 +121,24 @@ export function getAllSubjectParams(): {
     }
   }
   return params;
+}
+
+/** Lightweight list of every subject, used by the site-wide search. */
+export function getSearchEntries(): SearchEntry[] {
+  return VALID_YEARS.flatMap((year) =>
+    BRANCH_SLUGS.flatMap((branch) =>
+      getSubjectsForBranchYear(year, branch).map((subject) => ({
+        title: subject.title,
+        code: String(subject.code ?? ""),
+        slug: subject.slug,
+        year,
+        semesters: subject.semesters,
+        branch,
+        branchName: BRANCHES[branch],
+        topics: subject.units
+          .map((unit) => unitTopic(String(unit.title ?? "")))
+          .filter(Boolean),
+      }))
+    )
+  );
 }

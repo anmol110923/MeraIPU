@@ -5,6 +5,7 @@ import { ThemeProvider } from "@/providers/ThemeProvider";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { DottedSurface } from "@/components/dotted-surface";
+import { SubjectSearchProvider } from "@/components/search/SubjectSearch";
 import Script from "next/script";
 
 const syne = Syne({
@@ -66,11 +67,13 @@ export default function RootLayout({
         >
           <DottedSurface className="fixed inset-0 -z-10" />
           
-          <div className="min-h-screen flex flex-col">
-            <Navbar />
-            <main className="flex-1">{children}</main>
-            <Footer />
-          </div>
+          <SubjectSearchProvider>
+            <div className="min-h-screen flex flex-col">
+              <Navbar />
+              <main className="flex-1">{children}</main>
+              <Footer />
+            </div>
+          </SubjectSearchProvider>
 
         </ThemeProvider>
       </body>

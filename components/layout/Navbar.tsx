@@ -2,6 +2,7 @@
 "use client";
 
 import Link from "next/link";
+import { SearchTrigger } from "@/components/search/SubjectSearch";
 import { ThemeToggleButton } from "@/components/ui/ThemeToggleButton";
 
 export function Navbar() {
@@ -61,8 +62,11 @@ export function Navbar() {
           </Link>
         </nav>
 
-        {/* Theme Toggle */}
-        <ThemeToggleButton />
+        {/* Search and Theme Toggle */}
+        <div className="flex items-center gap-2">
+          <SearchTrigger />
+          <ThemeToggleButton />
+        </div>
       </div>
 
       {/* Mobile Navigation */}

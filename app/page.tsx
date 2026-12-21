@@ -1,3 +1,4 @@
+import { SearchTrigger } from "@/components/search/SubjectSearch";
 import { YearCards } from "@/components/home/YearCards";
 
 export default function HomePage() {
@@ -10,6 +11,9 @@ export default function HomePage() {
         <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
           Syllabus, practical files, and previous year questions for Guru Gobind Singh Indraprastha University — all in one place.
         </p>
+        <div className="mt-8">
+          <SearchTrigger variant="bar" />
+        </div>
       </section>
       <YearCards />
     </div>
