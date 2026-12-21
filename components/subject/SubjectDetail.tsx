@@ -80,7 +80,10 @@ export function SubjectDetail({ subject }: SubjectDetailProps) {
       {/* Tab content */}
       <AnimatedContainer delay={0.1} key={activeTab}>
         {activeTab === "syllabus" && (
-          <SyllabusAccordion units={subject.units} />
+          <SyllabusAccordion
+            units={subject.units}
+            storageKey={`${subject.year ?? ""}/${subject.branch}/${subject.slug}`}
+          />
         )}
 
         {activeTab === "notes" && (
