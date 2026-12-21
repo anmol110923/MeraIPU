@@ -33,7 +33,7 @@ npm start
 
 1. Create a new MDX file under `content/year<N>/<branch>/<slug>.mdx`.
 
-   - `year<N>`: use `year1`, `year2`, or `year3`.
+   - `year<N>`: use `year1` to `year4`.
    - `<branch>`: folder name matching a branch slug (e.g. `cse`, `it`, `bca`). See **How to add a new branch** if the branch folder doesn’t exist.
    - `<slug>`: URL-friendly name (e.g. `data-structures`, `mathematics-1`). This becomes the subject URL segment.
 
@@ -94,7 +94,7 @@ endSemSaviour:   # optional — YouTube videos (thumbnail + link)
 
 2. **Register the branch** in `constants/branches.ts`:
 
-   - Add a new entry to the `BRANCHES` object: `slug: "Display Name"`.
+   - Add a new entry to the right group in `BRANCH_GROUPS`: `slug: "Display Name"`.
    - Use a short, URL-friendly key (e.g. `biotech: "Biotechnology"`).
 
 The branch will then appear on the year selection page and in breadcrumbs. Subject list for that branch comes from the MDX files in the folder; if the folder is empty, the app shows a “Coming soon” state.

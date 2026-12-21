@@ -1,0 +1,42 @@
+---
+title: "Control System Design"
+code: "ICE-409T"
+year: 4
+semester: 7
+group: "PCE-4"
+branch: "ice"
+branchName: "Instrumentation & Control"
+credits: 4
+theoryCredits: 3
+labCredits: 1
+labCode: "ICE-409P"
+
+units:
+  - title: "Unit I"
+    content: |
+      State Space Representation of Continuous Time Systems: Terminology of state space representation, advantages of state space representation over classical representation, physical variable form, phase variable forms: controllable canonical form (companion I), observable canonical form (companion II), diagonal/Jordon canonical form (parallel realization), cascade realization, conversion of state model to transfer function.
+      Solution of State Equation: State Transition Matrix and its properties, computation of state transition matrix using Laplace transformation method, Cayley Hamilton theorem
+  - title: "Unit II"
+    content: |
+      Analysis and Design of Control System in State Space: Controllability, obersvability and detectability properties, Necessary and sufficiency conditions for complete state controllability and observability, State feedback structure, Pole placement design using state feedback. State observers – Full state observer.
+  - title: "Unit III"
+    content: |
+      Introduction to Compensator: Derivative and integral error compensation, Analysis of the basic approaches to compensation, cascade compensation, feedback compensation
+      Compensator Design using Root-locus: Improving steady-state error and transient response by feedback compensation, cascade compensation, integral, derivative compensation, Lag, Lead, Lag-Lead compensation
+  - title: "Unit IV"
+    content: |
+      Compensator Design using Frequency response: Systems with time delay, transient response through gain adjustment, Lag, Lead, Lag-Lead compensation
+      PID Controller Design: PID controller tuning: Ziegler-Nichols method, Cohen-coon method, Designing PID controller using Root-Locus
+  - title: "Practicals (ICE-409P)"
+    content: |
+      1. Study of magnitude and phase characteristics of lead, lag and lead-lag compensator.
+      2. Design a lead/lag compensator for getting desired specifications by root locus approach.
+      3. Design a lead/lag compensator for getting desired specifications by bode plot approach.
+      4. Simulation of controller settings of P, PI ,PID controllers (Kᴘ ,Tᵢ , Tꓒ) obtained through Ziegler-Nichols first and second method.
+      5. Design of PI/PD/PID controller for getting required performance specifications (damping factor, natural frequency, steady state error, phase margin, static error constants) using root locus and bode plot approaches.
+      6. Design a controller using direct controller synthesis for getting specified closed loop response.
+      7. Conversion of transfer function model to state space and vice versa.
+      8. Check for complete state controllability and complete state observability of a given system.
+      9. Design full order state observer using principle of duality between state feedback gain matrix K and observer gain matrix Ke
+      10. Performance comparison two controller tuning methods based on performance indices such as ISE, IAE, ITAE and ITSE.
+---

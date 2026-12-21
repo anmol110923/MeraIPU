@@ -14,13 +14,15 @@ export async function generateStaticParams() {
 }
 
 export default async function SubjectDetailPage({ params }: PageProps) {
-  const { year, branch, subject: subjectSlug } = await params;
+  const { year, branch, subject } = await params;
+  // Some content files have spaces in their names, which arrive encoded.
+  const subjectSlug = decodeURIComponent(subject);
   const yearNum = parseInt(year, 10);
 
   if (!getValidYears().includes(yearNum) || !BRANCHES[branch]) notFound();
 
-  const subject = getSubjectBySlug(yearNum, branch, subjectSlug);
-  if (!subject) notFound();
+  const subjectData = getSubjectBySlug(yearNum, branch, subjectSlug);
+  if (!subjectData) notFound();
 
   return (
     <div className="container mx-auto max-w-6xl px-4 py-8">
@@ -29,10 +31,10 @@ export default async function SubjectDetailPage({ params }: PageProps) {
         items={[
           { label: `Year ${year}`, href: `/year/${year}` },
           { label: BRANCHES[branch], href: `/year/${year}/${branch}` },
-          { label: subject.title },
+          { label: subjectData.title },
         ]}
       />
-      <SubjectDetail subject={subject} />
+      <SubjectDetail subject={subjectData} />
     </div>
   );
 }
