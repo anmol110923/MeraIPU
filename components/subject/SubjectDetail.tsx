@@ -6,6 +6,7 @@ import { TabNav, type SubjectTab } from "./TabNav";
 import { SyllabusAccordion } from "./SyllabusAccordion";
 import { PdfCard } from "./PdfCard";
 import { YoutubeCard } from "./YoutubeCard";
+import { ExternalResources } from "./ExternalResources";
 import { FeatureCard } from "@/components/ui/grid-feature-cards";
 import { motion, useReducedMotion } from "motion/react";
 import { BookOpen, FileText, FlaskConical, Clock, Youtube } from "lucide-react";
@@ -122,6 +123,8 @@ export function SubjectDetail({ subject }: SubjectDetailProps) {
           </div>
         )}
       </AnimatedContainer>
+
+      <ExternalResources links={subject.externalLinks} />
     </div>
   );
 }

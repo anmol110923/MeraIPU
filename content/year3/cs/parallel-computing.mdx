@@ -1,0 +1,44 @@
+---
+title: "Parallel Computing"
+code: "CIE-370T"
+year: 3
+semester: 6
+group: "PCE-3"
+branch: "cs"
+branchName: "Computer Science"
+credits: 4
+theoryCredits: 3
+labCredits: 1
+labCode: "CIE-370P"
+
+units:
+  - title: "Unit I"
+    content: |
+      Theory of Parallelism: Parallelism, Reason of parallel processing, Concepts and challenges, applications of parallel processing.
+      Parallel computer models: The state of computing, Classification of parallel computers, Flynn and Feng’s classification, SIMD and MIMD operations, Shared Memory vs. message passing multiprocessors, Distributed shared memory, Hybrid multiprocessors, multiprocessors and multicomputers, Multivector and SIMD computers, PRAM and VLSI Models.
+      Program and Network Properties: Conditions of parallelism, program partitioning and scheduling, program flow mechanism, system interconnection architecture.
+  - title: "Unit II"
+    content: |
+      Memory Hierarchy Design: Memory technologies and optimization, inclusion, coherence and locality, cache memory organization and cache performance optimization, shared memory organization, memory protection, virtual memory technology and introduction to buses, crossbar and multi-stage switches.
+      Pipelining and ILP: Instruction level parallelism and its exploitation- concepts and challenges, overcoming data hazards with dynamic scheduling. Pipelining, instruction and arithmetic pipelining designs, branch handling techniques, linear and non-linear pipeline processors, superscalar and super pipeline design.
+  - title: "Unit III"
+    content: |
+      Parallel architectures: multi-processor system interconnects, cache coherence and synchronization mechanism, message passing mechanism, vector processing principles, multivector multiprocessors, compound vector processing, principles of multithreading, latency hiding techniques- shared virtual memory, prefetching techniques, distributed coherent cache, scalable and multithread architectures, dataflow and hybrid architecture.
+  - title: "Unit IV"
+    content: |
+      Parallel Programming Platforms: Implicit Parallelism: Trends in Microprocessor Architectures, limitations of Memory System Performance, Dichotomy of Parallel Computing Platforms, Physical Organization of Parallel Platforms, Communication Costs in Parallel Machines, Routing Mechanisms for Interconnection Networks.
+      Parallel Programming Models: Shared variable models, message passing models, parallel languages and complier, code optimization and scheduling, Introduction of shared-memory MIMD machines and message-passing MIMD machines.
+  - title: "Practicals (CIE-370P)"
+    content: |
+      1. OpenMP – Basic programs such as Vector addition, Dot Product
+      2. OpenMP – Loop work-sharing and sections work-sharing
+      3. OpenMP – Combined parallel loop reduction and Orphaned parallel loop reduction
+      4. OpenMP – Matrix multiply (specify run of a GPU card, large scale data Complexity of the problem need to be specified)
+      5. MPI – Basics of MPI
+      6. MPI – Communication between MPI process
+      7. MPI – Advanced communication between MPI process
+      8. MPI – Collective operation with ‘synchronization’
+      9. MPI – Collective operation with ‘data movement’
+      10. MPI – Collective operation with ‘collective computation’
+      11. MPI – Non-blocking operation
+---

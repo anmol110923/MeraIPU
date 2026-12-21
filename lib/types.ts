@@ -14,10 +14,19 @@ export interface VideoLink {
   url: string;
 }
 
+/** This subject's page on other free IPU sites, which we credit and link to. */
+export interface ExternalLinks {
+  syllabusx?: string;
+  dotnotes?: string;
+}
+
 export interface SubjectFrontmatter {
   title: string;
   code: string;
-  semester: number;
+  year?: number;
+  semester?: number;
+  /** Elective slot, e.g. "PCE-1". Empty for compulsory papers. */
+  group?: string;
   branch: string;
   branchName: string;
   credits: number;
@@ -30,4 +39,7 @@ export interface SubjectFrontmatter {
 
 export interface Subject extends SubjectFrontmatter {
   slug: string;
+  /** Semesters the paper can be taught in; first-year papers may have two. */
+  semesters: number[];
+  externalLinks?: ExternalLinks;
 }

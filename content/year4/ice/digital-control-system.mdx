@@ -1,0 +1,40 @@
+---
+title: "Digital Control System"
+code: "ICE-421T"
+year: 4
+semester: 7
+group: "PCE-5"
+branch: "ice"
+branchName: "Instrumentation & Control"
+credits: 4
+theoryCredits: 3
+labCredits: 1
+labCode: "ICE-421P"
+
+units:
+  - title: "Unit I"
+    content: |
+      Introduction to Discrete Time Control Systems: Introduction, Digital control systems, Sampling Process and its Mathematical Analysis, Quantization, Data Acquisition, Mathematical Description of the Ideal Sampling Process-The Ideal Sampler, Construction of Sampled Signals, Data Reconstruction by Polynomial Extrapolation, Z-Transforms, Important properties and theorems of the Z-transform,Inverse Z-Transformation, z transform method for solving Difference Equations, The Limitations ofZ-Transform Method, Modified z transform.
+  - title: "Unit II"
+    content: |
+      Z-plane Analysis of Discrete-Time control systems: Introduction, Impulse sampling and Data Hold circuits, Block Diagram Analysis and Transfer Functions of Closed Loop Sampled Data Systems, Signal FlowGraphs of Sampled Data Systems, The pulse transfer function, Pulse transfer function of a digital PID controller, Realization of digital controllers and filters.
+  - title: "Unit III"
+    content: |
+      Design of Discrete –Time control system by Conventional Methods: System characteristic equation, Time response, Mapping S-plane into Z-plane, Steady state accuracy, Stability Techniques, Bi-linear transformation, Routh Hurwitz Criterion, Jury stability test, Root locus, Nyquist criterion, Bode diagram, interpretation of frequency response, Closed loop frequency response, State-Space Representations of Discrete-time system, Solving Discrete-time State –space Equations, Pulse Transfer function matrix, Discretization of continuous-time state–space equations
+  - title: "Unit IV"
+    content: |
+      Digital Controller Design: Introduction to controller design, Control system specification, Compensation, Implementation of digital control systems using DSPs and Microcontrollers, Large-scale industrial applications usingPLCs and SCADA, Introduction to Discrete-event systems and Hybrid Systems
+  - title: "Practicals (ICE-421P)"
+    content: |
+      1. Obtain the inverse Z –transform of the following: 𝑧 2 +2𝑧 𝑧(𝑧+1) 𝑋(𝑧) = 2 and 𝑓(𝑧) = 𝑧 −2𝑧+1 (𝑧−1)3
+      2. For the LTI systems described by the following difference equations generate its impulse response and unit step response: (a) Y(n) = x(n) + 2x(n − 1) (b) 𝑌(𝑛) = 0.9𝑦(𝑛 − 1) + 𝑥(𝑛) also find the analytical expression. (c) 𝑌(𝑛) − 0.3695𝑦(𝑛 − 1) + 0.1958𝑦(𝑛 − 2) = 0.2066𝑥(𝑛) + 0.4131𝑥(𝑛 − 1) + 0.2066𝑥(𝑛 − 2)
+      3. For the discrete-time transfer function
+      4. 25³ − 0.6273z² + 0.5153z − 0.1367 𝐻(𝑧) = Z³ − 2.811z² + 2.652z − 0.8395 obtain the following (a) Transfer function to polo-zero conversion (b) Draw the polo-zero plot (c) Polo-zero to transfer function (d) Find the partial fraction expression of the transfer function (e) r, p, k to transfer function (f) Root locus and stability analysis 10
+      5. Find the ZOH equivalent transfer function of . Obtained with the sampling period Ts=0.5sec. 5s+1
+      6. Obtain the six different realizations of the pulse transfer function. y(z) z+3 = 3 u(z) z + 9z 2 + 24z + 20
+      7. For the sampled data system shown in fig. below, find the response to step input.
+      8. Find the gain for stability.
+      9. Determine whether the system is observable and state controllable. −2 −1 −3 2 𝑥=[ 0 −2 1 ] 𝑋 + [1] 𝑢; 𝑦 = [4 6 8]𝑥 −7 −8 −9 2
+      10. Obtain bilinear transformation for (a) 𝑧 3 − 1.3𝑧 2 + 0.08𝑧 + 0.24 = 0analyze the stability. (b) Obtain the root locus and analyse the stability.
+      11. Find the pulse transfer function of the given continuous-time system given below 𝐴 = [0 0; 1 −0.1]; [𝐵 = [0.1 0]; 𝐶 = [0 1]; 𝐷 = [0], For sampling time 𝑇𝑠 = 0.2 𝑠.
+---

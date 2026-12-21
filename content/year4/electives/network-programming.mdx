@@ -1,0 +1,41 @@
+---
+title: "Network Programming"
+code: "NET-471T"
+year: 4
+semester: 7
+group: "Networks"
+branch: "electives"
+branchName: "Emerging & Open Area Electives"
+credits: 4
+theoryCredits: 3
+labCredits: 1
+labCode: "NET-471P"
+
+units:
+  - title: "Unit I"
+    content: |
+      Introduction to Network Programming: OSI model, Unix standards, TCP and UDP & TCP connection establishment and Format, Buffer sizes and limitation, standard internet services, Protocol usage by common internet application.
+      Sockets: Address structures, value – result arguments, Byte ordering and manipulation function and related functions Elementary TCP sockets – Socket, connect, bind, listen, accept, fork and exec function, concurrent servers. Close function and related function.
+  - title: "Unit II"
+    content: |
+      TCP client server: Introduction, TCP Echo server functions, Normal startup, terminate and signal handling server process termination, Crashing and Rebooting of server host shutdown of server host. Elementary UDP sockets: Introduction UDP Echo server function, lost datagram, summary of UDP example, Lack of flow control with UDP, determining outgoing interface with UDP. I/O Multiplexing: I/O Models, select function, Batch input, shutdown function, poll function, TCP Echo server. Socket options: getsockopt and setsockopt functions. Socket states, Generic socket option, IPV4 socket option, ICMPV6 socket option, IPV6 socket options and TCP socket options. Advanced I/O Functions-Introduction, Socket Timeouts, recv and send Functions, readv and writev Functions, recvmsg and sendmsg Functions, Ancillary Data, How Much Data Is Queued? Sockets and Standard I/O.
+  - title: "Unit III"
+    content: |
+      Elementary name and Address conversions: DNS, gethost by Name function, Resolver option, Function and IPV6 support, uname function, other networking information. Daemon Processes and inetd Superserver: Introduction, syslogd Daemon, syslog Function, daemon_init Function, inetd Daemon, daemon_inetd Function Broadcasting- Introduction, Broadcast Addresses, Unicast versus Broadcast, dg_cli Function Using Broadcasting, Race Conditions Multicasting: Introduction, Multicast Addresses, Multicasting versus Broadcasting on A LAN, Multicasting on a WAN, Multicast Socket Options, mcast_join and Related Functions, dg_cli Function Using Multicasting, Receiving MBone Session Announcements, Sending and Receiving, SNTP: Simple Network Time Protocol, SNTP.
+  - title: "Unit IV"
+    content: |
+      Raw Sockets-Introduction, Raw Socket Creation, Raw Socket Output, Raw Socket Input, Ping Program, Traceroute Program, An ICMP Message Daemon, Datalink Access- Introduction, BPF: BSD Packet Filter, DLPI:
+      Data Link Provider Interface, Linux: SOCK_PACKET, libpcap: Packet Capture Library, Examining the UDP Checksum Field. Remote Login: Terminal line disciplines, Pseudo-Terminals, Terminal modes, Control Terminals, rlogin Overview, RPC Transparency Issues.
+  - title: "Practicals (NET-471P)"
+    content: |
+      1. Write a program to Create Sockets for Sending and Receiving data.
+      2. Write a program to obtain the Local & Remote Socket Address.
+      3. Write a program to obtain the Local & Remote Socket Address.
+      4. Write a program to obtain the Information about The (A) Host (B) Network (C) Protocols (D) Domains.
+      5. Write a program to manipulate the IP Address.
+      6. Write a program to write a Telnet Client.
+      7. Write a program to make an FTP Client.
+      8. Write a program to implement Web Server using sockets
+      9. Write a program for file access using sockets
+      10. Write the programs to demonstrate the usage of Advanced socket system calls like getsockopt(), setsockopt(), getpeername (), getsockname(), readv() and writev()
+---

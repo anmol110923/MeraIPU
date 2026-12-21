@@ -1,0 +1,45 @@
+---
+title: "Programming in Linux Environment"
+code: "OSD-455T"
+year: 4
+semester: 7
+group: "OAE-2"
+branch: "cse-ds"
+branchName: "CSE (Data Science)"
+credits: 4
+theoryCredits: 3
+labCredits: 1
+labCode: "OSD-455P"
+
+units:
+  - title: "Unit I"
+    content: |
+      Linux Utilities: File handling utilities, Security by file permissions, Process utilities, Disk utilities, Networking commands, Filters, Text Processing utilities and backup utilities. sed- scripts, operation, address, commands, applications, awk- execution, fields and records, scripts, operations, patterns, actions, associative arrays, string and mathematical functions, system commands in awk, applications.
+      Shell programming with the Bourne again shell(bash): Introduction, shell responsibilities, pipes and Redirection, Here documents, Running a shell scripts, The shell as a programming language, Shell meta characters, File name substitution, Shell variables, Command substitution, Shell commands, The environment, Quoting, Test command, control structures, arithmetic in shell, shell script examples, interrupt processing, functions, debugging shell scripts
+  - title: "Unit II"
+    content: |
+      Files and Directories: File Concept, File types, File system Structure, File meta data – Inodes, Kernel support for files, System calls for I/O operations – open, create, read, write, lseek, dup2. File status information – stat family, file and record locking, fcntl function, Links – Soft links & hard links – symlink, link, unlink.
+      Directories – creating, removing, changing directories – mkdir, rmdir, chdir, obtaining current working directory – getcwd, directory contents, scanning directories – opendir, readdir, closedir, rewinddir functions.
+  - title: "Unit III"
+    content: |
+      Process: Process concepts, layout of C program image in main memory, process environment –environment list, environment variables, getenv, setenv, Kernel support for process, process identification, process control-process creation. Replacing a process image, Waiting for a process, process termination, zombie process, orphan process, system call interface form process management – fork, vfork, exit, wait, waitpid, exec family, process groups, session and controlling terminal, difference between threads and processes. Signal- Introduction to signals, Signal generation and handling, Kernel support for signal, Signal function, unreliable signals, reliable signals, Kill, raise, alarm, pause, abort, sleep functions.
+  - title: "Unit IV"
+    content: |
+      Interprocess Communications:- Introduction to IPC, IPC between processes on a single computer, IPC between processes on different systems, pipes – creating, IPC between related processes using Unnamed Pipes, FIFOs – creation, IPC between unrelated processes using FIFO (named pipes), difference between named and unnamed pipes, popen and pclose library functions.
+      Message Queues – kernel support for messages, APIs for Message Queues, client/server examples.
+      Semaphores – Kernel support for semaphores, APIs for semaphores, FILE locking with semaphores.
+      Sockets: Introduction to Berkeley Sockets, IPC over a network, client/server model, Sockets Address Structure(UNIX Domain & Internet Domain), ]
+  - title: "Practicals (OSD-455P)"
+    content: |
+      1. a) Study of Unix/Linux general purpose utility command list man, who, cat, cd, cp, ps, ls, mv, rm, mkdir, rmdir, echo, more, date, time, kill, history, chmod, chown, finger, pwd, cal, logout, shutdown. b) Study of vi editor. c) Study of Bash shell, Bourne shell and C shell in Unix/Linux operating system. d) Study of Unix/Linux file system (tree structure).
+      2. Write a C program to emulate the UNIX ls –l command.
+      3. Write a C program that illustrates how to execute two commands concurrently with a command pipe. Ex: - ls –l | sort.
+      4. Write a shell script to count lines, words & characters in its input. (do not use wc).
+      5. Implement message queue form of IPC.
+      6. Write a shell script to compute GCD & LCM of two numbers.
+      7. Write a shell script to find whether a given number is prime2.
+      8. Write a C program that makes a copy of a file using standard I/O, and system calls.
+      9. Write a C program that illustrates two processes communicating using shared memory.
+      10. Write shell script for- a) Showing the count of users logged in b) Printing Column list of files in your home directory. c) Listing your job with below normal priority
+      11. Write a Socket program to print system date and time (Using TCP/IP).
+---
