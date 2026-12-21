@@ -60,7 +60,27 @@ export function SubjectDetail({ subject }: SubjectDetailProps) {
 
       {/* Feature cards grid */}
       <AnimatedContainer delay={0.2}>
-        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 divide-x divide-y divide-dashed border border-dashed rounded-xl overflow-hidden mb-8">
+        {/* Mobile: one compact, scrollable row of tabs */}
+        <div className="sm:hidden -mx-4 mb-6 overflow-x-auto px-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+          <div className="flex w-max gap-2">
+            {TAB_FEATURES.map((f) => (
+              <button
+                key={f.key}
+                onClick={() => setActiveTab(f.key as SubjectTab)}
+                className={`flex items-center gap-2 rounded-full border px-3.5 py-2 text-sm font-medium whitespace-nowrap transition-colors ${
+                  activeTab === f.key
+                    ? "border-primary/40 bg-primary/10 text-primary"
+                    : "border-border text-muted-foreground hover:bg-muted/50"
+                }`}
+              >
+                <f.icon className="size-4" strokeWidth={1.5} aria-hidden />
+                {f.title}
+              </button>
+            ))}
+          </div>
+        </div>
+
+        <div className="hidden sm:grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 divide-x divide-y divide-dashed border border-dashed rounded-xl overflow-hidden mb-8">
           {TAB_FEATURES.map((f, i) => (
             <button
               key={f.key}
